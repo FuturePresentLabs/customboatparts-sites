@@ -3,7 +3,7 @@
 Monorepo containing two Hugo landing sites:
 
 - `sites/seattlecustomboatparts.com`
-- `sites/floridacustomerboatparts.com`
+- `sites/floridacustomboatparts.com`
 
 Shared theme lives in `themes/landing`.
 
@@ -20,7 +20,7 @@ cd sites/seattlecustomboatparts.com
 hugo server
 
 # Florida
-cd ../floridacustomerboatparts.com
+cd ../floridacustomboatparts.com
 hugo server
 ```
 
@@ -28,5 +28,5 @@ hugo server
 
 ```bash
 cd sites/seattlecustomboatparts.com && hugo
-cd ../floridacustomerboatparts.com && hugo
+cd ../floridacustomboatparts.com && hugo
 ```
